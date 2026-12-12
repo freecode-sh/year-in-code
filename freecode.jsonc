@@ -2,10 +2,10 @@
   "template": {
     "slug": "year-in-code",
     "title": "Cadence",
-    "kind": "Year in code poster generator",
+    "kind": "Git activity poster generator",
     "description": "Paste commit dates, pick a palette and download a 1200 × 1500 PNG of your coding year.",
     "overview": {
-      "about": "Cadence draws a personalized poster with the browser’s Canvas API. Each month shapes a ridge in the artwork. The totals count commits, distinct author dates and the busiest month. Pasted dates stay in the tab.",
+      "about": "Make a year in code recap from Git commit dates. Each ridge in the poster represents a month. Paste dates from your local repository, select a color palette and export a high-resolution PNG to share.",
       "useCases": [
         "Make a year-end recap",
         "Compare activity across years"
@@ -18,6 +18,10 @@
     },
     "faq": [
       {
+        "question": "Do I need to connect my GitHub account?",
+        "answer": "No. The poster uses dates pasted into the browser. Your source code and commit messages stay out of the poster."
+      },
+      {
         "question": "How do I get dates without sharing my source code?",
         "answer": "Run git log --format=%as in your repository. Paste the output into Commit dates. It contains author dates without commit messages or code."
       }
@@ -29,12 +33,26 @@
     "screenshots": [
       {
         "path": "docs/art/desktop.webp",
-        "caption": "Poster editor and acid green activity print"
+        "caption": "Poster editor and acid green activity print",
+        "dimensions": {
+          "width": 1280,
+          "height": 850
+        }
       },
       {
         "path": "docs/art/mobile.webp",
-        "caption": "Poster preview on a phone"
+        "caption": "Poster preview on a phone",
+        "dimensions": {
+          "width": 390,
+          "height": 844
+        }
       }
+    ],
+    "tags": [
+      "Developer tools",
+      "Design",
+      "Students",
+      "Apps"
     ]
   },
   "workspace": {
