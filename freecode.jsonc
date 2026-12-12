@@ -1,0 +1,43 @@
+{
+  "template": {
+    "slug": "year-in-code",
+    "title": "Cadence",
+    "kind": "Year in code poster generator",
+    "description": "Paste commit dates, pick a palette and download a 1200 × 1500 PNG of your coding year.",
+    "overview": {
+      "about": "Cadence draws a personalized poster with the browser’s Canvas API. Each month shapes a ridge in the artwork. The totals count commits, distinct author dates and the busiest month. Pasted dates stay in the tab.",
+      "useCases": [
+        "Make a year-end recap",
+        "Compare activity across years"
+      ],
+      "includes": [
+        "Three color palettes",
+        "Automatic year selection from pasted dates",
+        "High-resolution PNG export"
+      ]
+    },
+    "faq": [
+      {
+        "question": "How do I get dates without sharing my source code?",
+        "answer": "Run git log --format=%as in your repository. Paste the output into Commit dates. It contains author dates without commit messages or code."
+      }
+    ],
+    "cover": {
+      "path": "docs/art/cover.webp",
+      "caption": "Cadence cover"
+    },
+    "screenshots": [
+      {
+        "path": "docs/art/desktop.webp",
+        "caption": "Poster editor and acid green activity print"
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "caption": "Poster preview on a phone"
+      }
+    ]
+  },
+  "workspace": {
+    "runtime": "worker"
+  }
+}

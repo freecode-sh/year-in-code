@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cadence · Year in code</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong><span>◢◢◢</span> Cadence</strong><button id="save">Download PNG ↓</button>
+    </header>
+    <main>
+      <section>
+        <h1>Year in code</h1>
+        <p>Turn a year of commits into a print.</p>
+        <label>Display name<input id="name" value="Alex Park" maxlength="30" /></label>
+        <label>Year<select id="year"></select></label>
+        <fieldset>
+          <legend>Palette</legend>
+          <button aria-pressed="true" data-color="#c8ff43" style="--color: #c8ff43">Acid</button>
+          <button aria-pressed="false" data-color="#ffa595" style="--color: #ffa595">Coral</button>
+          <button aria-pressed="false" data-color="#86ceff" style="--color: #86ceff">Ice</button>
+        </fieldset>
+        <label
+          >Commit dates<textarea
+            id="dates"
+            rows="4"
+            placeholder="Paste dates here, one per line"
+            spellcheck="false"
+          ></textarea>
+        </label>
+        <div class="meta"><small role="status"></small><button id="sample">Use sample</button></div>
+        <details>
+          <summary>Get dates from a Git project</summary>
+          <p>
+            In your repository, run this command and paste the output above. Each line represents
+            one commit by any author in the current branch history.
+          </p>
+          <code>git log --format=%as</code>
+          <p>Your dates stay in this tab. Refresh to clear them.</p>
+        </details>
+      </section>
+      <div class="preview">
+        <canvas width="1200" height="1500" aria-label="Activity poster"></canvas>
+        <div class="scale"><span>4 : 5</span>1200 × 1500 PNG</div>
+      </div>
+    </main>
+  </body>
+</html>
